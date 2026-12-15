@@ -4,6 +4,8 @@
 
 打通 **「旧稿无损换版 → Zotero 原生动态活引用 → 原生 OOXML 学术精排 → WPS/Word 静默导 PDF → WinRT 逐页视觉验收 → 期刊标准持续沉淀」** 全链路工作流。
 
+> 首次使用请先阅读 **[操作文档（环境配置、Zotero MCP、CSL 样式与实战教程）](./操作文档.md)**。
+
 ---
 
 ## 核心特性
@@ -39,6 +41,7 @@
 cn-journal-docx/
 ├── SKILL.md                                         # Skill 主指令（7步标准工作流）
 ├── README.md                                        # 项目说明文档
+├── 操作文档.md                                       # 环境配置、Zotero MCP、CSL 与使用手册
 ├── LICENSE                                          # MIT 开源协议
 ├── references/
 │   ├── journals_index.md                            # 已入库期刊总台账与变更日志
