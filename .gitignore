@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pdf
+*.png
+*.docx
+*.doc
+~$*
+.DS_Store
+Thumbs.db
+preview*/
+tmp/
+scratch/
